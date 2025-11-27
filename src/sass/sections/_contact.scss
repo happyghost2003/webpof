@@ -1,0 +1,50 @@
+#contact {
+  background-color: $white-color !important;
+  background-image: none !important;
+
+  // giữ góc nghiêng trắng
+  -webkit-clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
+
+  padding: 15rem 0 10rem 0;
+  margin-top: -10rem;
+  margin-bottom: -1px;
+  text-align: center;
+
+  .section-title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: $dark-blue-text !important;   // => GIỐNG HERO
+    margin-bottom: 3rem;
+  }
+
+  .contact-wrapper {
+    margin-top: 2rem;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+
+    &__text {
+      margin-bottom: 3rem;
+      font-size: 2rem;
+      color: $dark-blue-text !important; // subtitle giống HERO
+    }
+
+    a {
+      display: inline-block;
+      font-size: 2rem;
+      padding: 1rem 2.2rem;
+      border: 2px solid $primary-color !important;
+      color: $primary-color !important;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+
+      // Y CHANG HERO
+      &:hover {
+        background: $primary-color !important;
+        color: $white-color !important;
+      }
+    }
+  }
+}
