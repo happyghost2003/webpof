@@ -1,50 +1,54 @@
 #contact {
-  background-color: $white-color !important;
-  background-image: none !important;
-
-  // giữ góc nghiêng trắng
+  background-image: linear-gradient(
+    135deg,
+    $primary-color 0%,
+    $secondary-color 100%
+  );
   -webkit-clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
   clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
-
   padding: 15rem 0 10rem 0;
   margin-top: -10rem;
   margin-bottom: -1px;
-  text-align: center;
+  color: $white-color;
 
-  .section-title {
-    font-size: 4rem;
-    font-weight: 800;
-    color: $dark-blue-text !important;   // => GIỐNG HERO
-    margin-bottom: 3rem;
+  @include respond(tab-land) {
+    padding: 10rem 0;
+    clip-path: none;
+    margin-top: 0;
+    -webkit-clip-path: none;
   }
 
   .contact-wrapper {
-    margin-top: 2rem;
-    max-width: 650px;
-    margin-left: auto;
-    margin-right: auto;
+    margin-top: 3.2rem;
+    padding: 0 2rem;
+    backface-visibility: hidden;
 
     &__text {
-      margin-bottom: 3rem;
-      font-size: 2rem;
-      color: $dark-blue-text !important; // subtitle giống HERO
+      margin-bottom: 2.5rem;
     }
 
+    &__text,
     a {
-      display: inline-block;
-      font-size: 2rem;
-      padding: 1rem 2.2rem;
-      border: 2px solid $primary-color !important;
-      color: $primary-color !important;
-      border-radius: 6px;
-      font-weight: 600;
-      transition: all 0.2s ease;
+      font-size: 2.4rem;
 
-      // Y CHANG HERO
-      &:hover {
-        background: $primary-color !important;
-        color: $white-color !important;
+      @include respond(phone) {
+        font-size: 2rem;
       }
+    }
+  }
+
+  /* === NÚT LIÊN HỆ – giống View Resume === */
+  .contact-btn {
+    background: transparent !important;
+    border: 2px solid $white-color !important;
+    color: $white-color !important;
+    font-weight: 700;
+
+    &:hover,
+    &:focus {
+      background: $white-color !important;
+      color: $primary-color !important;
+      border-color: $white-color !important;
     }
   }
 }
